@@ -33,6 +33,18 @@ CampusReserve proposes an online platform that allows users to:
 - **Teaching Assistants and Professors:** Academic staff who need to reserve classrooms or equipment.
 - **Administrative Staff:** University employees responsible for managing campus resources.
 
+## 9. Proposed Booking Workflow
+
+The proposed booking process would follow these simple steps:
+
+1. The user accesses the platform.
+2. The user browses available rooms or equipment.
+3. The user selects the required resource and preferred date and time.
+4. The user submits a booking request.
+5. The responsible university staff member reviews the request.
+6. The user receives an update about the booking status.
+
+
 ## 5. Expected Benefits
 
 - **Time Efficiency:** Reduces the time spent searching for available resources and making booking arrangements.
